@@ -1,0 +1,5 @@
+.venv/ 
+.env
+__pyscache__/
+*.pyc
+desktop.ini
