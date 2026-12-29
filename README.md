@@ -2,7 +2,7 @@
 
 A responsive personal portfolio web application built with **Python** and **Flask**, showcasing my projects, certificates, skills, and downloadable resume.
 
-🌐 **Live Demo:** [https://onrender.com](https://onrender.com)
+🌐 **Live Demo:** [https://onrender.com](https://portfolio-lnrm.onrender.com)
 
 ---
 
